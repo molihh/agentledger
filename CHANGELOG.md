@@ -43,4 +43,4 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - A run in which retrieval found nothing was attributed to `MODEL_ERROR` even though the
   model never received evidence; it is now `RETRIEVAL_MISS`.
 
-[0.1.0]: https://github.com/your-org/agentledger/releases/tag/v0.1.0
+[0.1.0]: https://github.com/molihh/agentledger/releases/tag/v0.1.0
