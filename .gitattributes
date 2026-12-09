@@ -1,0 +1,6 @@
+# Runs are byte-stable across platforms, so line endings must not vary by checkout.
+* text=auto eol=lf
+
+*.png binary
+*.gz binary
+*.whl binary

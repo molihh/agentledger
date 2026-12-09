@@ -1,0 +1,14 @@
+{"id": "cache-ttl", "question": "cache TTL", "expected_answer": "300 seconds", "required_evidence": ["cache.md"]}
+{"id": "retry-backoff", "question": "retry backoff jitter", "expected_answer": "exponential backoff", "required_evidence": ["retry.md"]}
+{"id": "invoice-cycle", "question": "invoices issued", "expected_answer": "monthly", "required_evidence": ["billing.md"]}
+{"id": "token-expiry", "question": "session tokens expire", "expected_answer": "24 hours", "required_evidence": ["auth.md"]}
+{"id": "rate-limit", "question": "API requests per minute", "expected_answer": "120 requests", "required_evidence": ["limits.md"]}
+{"id": "object-encryption", "question": "objects encrypted", "expected_answer": "AES-256", "required_evidence": ["storage.md"]}
+{"id": "log-retention", "question": "logs retained", "expected_answer": "90 days", "required_evidence": ["logging.md"]}
+{"id": "service-regions", "question": "service regions", "expected_answer": "three regions", "required_evidence": ["regions.md"]}
+{"id": "backup-cadence", "question": "backups run", "expected_answer": "six hours", "required_evidence": ["backups.md"]}
+{"id": "multi-hop", "question": "cache TTL and billing cycle", "expected_answer": "300 seconds", "required_evidence": ["cache.md", "billing.md"]}
+{"id": "stopword-heavy", "question": "How many retries are allowed before giving up?", "expected_answer": "5", "required_evidence": ["retry.md"]}
+{"id": "unanswerable", "question": "maximum upload size", "expected_answer": "50 MB", "required_evidence": ["uploads.md"]}
+{"id": "morphological", "question": "encryption", "expected_answer": "AES-256", "required_evidence": ["storage.md"]}
+{"id": "answer-not-first-line", "question": "support SLA", "expected_answer": "four hours", "required_evidence": ["faq.md"]}

@@ -1,0 +1,19 @@
+{
+  "agent": {
+    "name": "docs-researcher",
+    "system_prompt": "Answer only from retrieved evidence.",
+    "model": "deterministic-v1",
+    "tools": ["search", "read"],
+    "max_steps": 6
+  },
+  "task": {
+    "id": "cache-ttl",
+    "question": "What is the cache TTL?"
+  },
+  "workspace": "docs",
+  "oracle": {
+    "task_id": "cache-ttl",
+    "expected_answer": "300 seconds",
+    "required_evidence": ["cache.md"]
+  }
+}
